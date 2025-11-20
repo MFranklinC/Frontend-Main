@@ -1,0 +1,16 @@
+.community {
+  text-align: center;        /* centers text horizontally */
+  padding: 50px 20px;        /* spacing for clean layout */
+  background-color: #f9f9f9; /* optional soft background */
+}
+
+.community h2 {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.community p {
+  font-size: 18px;
+  color: #555;
+}

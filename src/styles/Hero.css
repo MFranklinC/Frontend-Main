@@ -1,0 +1,79 @@
+.hero {
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  display: flex;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 60px 80px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #222;
+  margin-bottom: 20px; /* spacing between title and subtitle */
+}
+
+.hero h1 span {
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+}
+
+.hero h1 span.show {
+  opacity: 1;
+}
+
+.animated-text {
+  font-size: 1.3rem;
+  color: #444;
+  margin-bottom: 30px; /* spacing before button */
+}
+
+.animated-text span {
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+}
+
+.animated-text span.show {
+  opacity: 1;
+}
+
+.hero-btn-container {
+  margin-top: 10px;
+}
+
+.shop-btn {
+  background-color: #ffd700;
+  border: none;
+  color: black;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.shop-btn:hover {
+  background-color: #ebb104;
+  transform: scale(1.05);
+}

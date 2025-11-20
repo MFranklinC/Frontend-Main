@@ -1,23 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import Catalog from "./components/Catalog";
+import MixMatch from "./components/MixMatch";
+import PromoBanner from "./components/PromoBanner";
+import Community from "./components/Community";
+import QuickLinks from "./components/QuickLinks";
+import Footer from "./components/Footer";
+import "./App.css";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Navbar />
+      <Hero />
+      <Catalog />
+      <MixMatch />
+      <PromoBanner />
+      <Community />
+      <QuickLinks />
+      <Footer />
     </div>
   );
 }

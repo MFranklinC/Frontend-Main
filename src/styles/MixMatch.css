@@ -1,0 +1,19 @@
+.mixmatch {
+  text-align: center;
+  background: #fff;
+  border-top: 2px solid #ffd700;
+  padding: 50px 20px;
+}
+
+.mixmatch-btn {
+  background: #ffd700;
+  border: none;
+  padding: 12px 25px;
+  font-weight: bold;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.mixmatch-btn:hover {
+  background: #e6be00;
+}
